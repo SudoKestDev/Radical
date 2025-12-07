@@ -1,0 +1,6 @@
+@Radical_HostAddress = http://localhost:5114
+
+GET {{Radical_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
